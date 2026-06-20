@@ -1,0 +1,25 @@
+{
+	menuDef
+	{
+		name "popup_cac_equipment"
+		rect -64 108 336 220 1 1
+		popup
+		outOfBoundsClick
+		visible 1
+		style 1
+		forecolor 0 0 0 0.9
+		background "white"
+		focuscolor 1 1 1 1
+		onOpen { focusfirst; }
+		onEsc { close self; }
+		itemDef { rect 0 0 336 220 0 0 decoration visible 1 style 1 forecolor 0 0 0 0.9 background "white" textscale 0.55 }
+		itemDef { rect 0 0 336 20 0 0 decoration visible 1 forecolor 1 1 1 1 textfont 9 textalign 4 textalignx 8 textscale 0.375 text "EQUIPMENT" }
+		itemDef { rect 0 24 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Frag Grenade" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:frag_grenade_mp"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "frag_grenade_mp" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 44 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Semtex" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:semtex_mp"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "semtex_mp" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 64 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Throwing Knife" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:throwingknife_mp"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "throwingknife_mp" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 84 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Tactical Insertion" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:specialty_tacticalinsertion"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "specialty_tacticalinsertion" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 104 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Blast Shield" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:specialty_blastshield"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "specialty_blastshield" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 124 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Claymore" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:claymore_mp"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "claymore_mp" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 144 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "C4" action { play "mouse_click"; scriptmenuresponse "noqs_cac:equipment:c4_mp"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "perks" , 0 , "c4_mp" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+	}
+}

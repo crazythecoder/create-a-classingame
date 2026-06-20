@@ -1,0 +1,230 @@
+{
+	menuDef
+	{
+		name "menu_cac_assault"
+		rect 0 0 640 480 0 0
+		fullscreen 1
+		visible 1
+		focuscolor 1 1 1 1
+		blurWorld 5
+		onOpen
+		{
+			focusfirst;
+			setLocalVarBool "ui_inCac" ( 1 );
+		}
+		onClose
+		{
+			execnow "uploadstats";
+			setLocalVarBool "ui_inCac" ( 0 );
+		}
+		onEsc
+		{
+			execnow "uploadstats";
+			close self;
+		}
+		itemDef
+		{
+			rect 0 0 640 480 4 4
+			decoration
+			visible 1
+			style 1
+			forecolor 0 0 0 0.72
+			backcolor 0 0 0 0.72
+			background "white"
+			textscale 0.55
+		}
+		itemDef
+		{
+			rect 0 0 272 28 1 1
+			decoration
+			visible 1
+			forecolor 1 1 1 1
+			textfont 9
+			textalign 6
+			textalignx -60
+			textscale 0.5
+			text "CREATE A CLASS"
+		}
+		itemDef
+		{
+			rect -64 28 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Primary Weapon"
+			action { play "mouse_click"; open "popup_cac_assault_primary"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 48 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Primary Attachment"
+			action { play "mouse_click"; open "popup_primary_attachments"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 68 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Secondary Weapon"
+			action { play "mouse_click"; open "popup_cac_weapon_secondary"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 88 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Secondary Attachment"
+			action { play "mouse_click"; open "popup_secondary_attachments"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 108 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Equipment"
+			action { play "mouse_click"; open "popup_cac_equipment"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 128 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Tactical"
+			action { play "mouse_click"; open "popup_cac_extra"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -64 168 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "Back"
+			action { play "mouse_click"; execnow "uploadstats"; close self; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; setLocalVarBool "ui_menuAButton" ( 1 ); }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; setLocalVarBool "ui_menuAButton" ( 0 ); }
+		}
+		itemDef
+		{
+			rect -260 60 250 20 3 1
+			decoration
+			visible 1
+			forecolor 1 1 1 1
+			textfont 3
+			textalign 4
+			textscale 0.35
+			exp text ( "Class: " + getplayerdata( "customClasses" , localvarint( "classIndex" ) , "name" ) )
+		}
+		itemDef
+		{
+			rect -260 88 250 20 3 1
+			decoration
+			visible 1
+			forecolor 1 1 1 0.85
+			textfont 3
+			textalign 4
+			textscale 0.35
+			exp text ( "Primary: @" + tablelookup( "mp/statsTable.csv" , 4 , getplayerdata( "customClasses" , localvarint( "classIndex" ) , "weaponSetups" , 0 , "weapon" ) , 3 ) )
+		}
+		itemDef
+		{
+			rect -260 108 250 20 3 1
+			decoration
+			visible 1
+			forecolor 1 1 1 0.85
+			textfont 3
+			textalign 4
+			textscale 0.35
+			exp text ( "Primary Attachment: @" + tablelookup( "mp/attachmentTable.csv" , 4 , getplayerdata( "customClasses" , localvarint( "classIndex" ) , "weaponSetups" , 0 , "attachment" , 0 ) , 3 ) )
+		}
+		itemDef
+		{
+			rect -260 136 250 20 3 1
+			decoration
+			visible 1
+			forecolor 1 1 1 0.85
+			textfont 3
+			textalign 4
+			textscale 0.35
+			exp text ( "Secondary: @" + tablelookup( "mp/statsTable.csv" , 4 , getplayerdata( "customClasses" , localvarint( "classIndex" ) , "weaponSetups" , 1 , "weapon" ) , 3 ) )
+		}
+		itemDef
+		{
+			rect -260 156 250 20 3 1
+			decoration
+			visible 1
+			forecolor 1 1 1 0.85
+			textfont 3
+			textalign 4
+			textscale 0.35
+			exp text ( "Secondary Attachment: @" + tablelookup( "mp/attachmentTable.csv" , 4 , getplayerdata( "customClasses" , localvarint( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 ) , 3 ) )
+		}
+	}
+}

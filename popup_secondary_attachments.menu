@@ -1,0 +1,26 @@
+{
+	menuDef
+	{
+		name "popup_secondary_attachments"
+		rect -64 88 336 240 1 1
+		popup
+		outOfBoundsClick
+		visible 1
+		style 1
+		forecolor 0 0 0 0.9
+		background "white"
+		focuscolor 1 1 1 1
+		onOpen { focusfirst; }
+		onEsc { close self; }
+		itemDef { rect 0 0 336 240 0 0 decoration visible 1 style 1 forecolor 0 0 0 0.9 background "white" textscale 0.55 }
+		itemDef { rect 0 0 336 20 0 0 decoration visible 1 forecolor 1 1 1 1 textfont 9 textalign 4 textalignx 8 textscale 0.375 text "SECONDARY ATTACHMENT" }
+		itemDef { rect 0 24 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "None" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:none"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "none" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 44 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Akimbo" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:akimbo"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "akimbo" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 64 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Silencer" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:silencer"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "silencer" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 84 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "FMJ" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:fmj"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "fmj" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 104 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Tactical Knife" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:tactical"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "tactical" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 124 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Extended Mags" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:xmags"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "xmags" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 144 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Red Dot Sight" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:reflex"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "reflex" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+		itemDef { rect 0 164 336 20 0 0 visible 1 group "mw2_popup_button" style 1 forecolor 1 1 1 1 background "popup_button_selection_bar_short" type 1 textfont 3 textalign 4 textalignx 8 textscale 0.375 text "Grip" action { play "mouse_click"; scriptmenuresponse "noqs_cac:sattach:grip"; setPlayerData ( "customClasses" , "localVarInt" ( "classIndex" ) , "weaponSetups" , 1 , "attachment" , 0 , "grip" ); execnow "uploadstats"; close self; } onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; } leaveFocus { setItemColor self backcolor 1 1 1 0; } }
+	}
+}

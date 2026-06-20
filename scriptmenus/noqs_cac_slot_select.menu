@@ -1,0 +1,254 @@
+{
+	menuDef
+	{
+		name "noqs_cac_slot_select"
+		rect 0 0 640 480 0 0
+		forecolor 1 1 1 1
+		focuscolor 1 1 1 1
+		fullscreen 1
+		blurWorld 7
+		onOpen
+		{
+			focusfirst;
+		}
+		onEsc
+		{
+			close self;
+		}
+		itemDef
+		{
+			rect 0 0 640 480 4 4
+			decoration
+			visible 1
+			style 3
+			forecolor 0 0 0 0.35
+			background "white"
+			textscale 0.55
+		}
+		itemDef
+		{
+			rect 0 0 272 28 1 1
+			decoration
+			visible 1
+			forecolor 1 1 1 1
+			textfont 9
+			textalign 6
+			textalignx -60
+			textscale 0.5
+			text "EDIT CREATE-A-CLASS"
+		}
+		itemDef
+		{
+			name "edit_custom_1"
+			rect -64 28 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 1"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:0"; setLocalVarInt "classIndex" ( 0 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_2"
+			rect -64 48 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 2"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:1"; setLocalVarInt "classIndex" ( 1 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_3"
+			rect -64 68 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 3"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:2"; setLocalVarInt "classIndex" ( 2 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_4"
+			rect -64 88 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 4"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:3"; setLocalVarInt "classIndex" ( 3 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_5"
+			rect -64 108 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 5"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:4"; setLocalVarInt "classIndex" ( 4 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_6"
+			rect -64 128 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 6"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:5"; setLocalVarInt "classIndex" ( 5 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_7"
+			rect -64 148 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 7"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:6"; setLocalVarInt "classIndex" ( 6 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_8"
+			rect -64 168 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 8"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:7"; setLocalVarInt "classIndex" ( 7 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_9"
+			rect -64 188 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 9"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:8"; setLocalVarInt "classIndex" ( 8 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			name "edit_custom_10"
+			rect -64 208 336 20 1 1
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "CUSTOM CLASS 10"
+			action { play "mouse_click"; scriptmenuresponse "noqs_cac:slot:9"; setLocalVarInt "classIndex" ( 9 ); close self; open "menu_cac_assault"; }
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+		itemDef
+		{
+			rect -64 -20 336 20 1 3
+			visible 1
+			group "mw2_button"
+			style 1
+			forecolor 1 1 1 1
+			disablecolor 0.6 0.55 0.55 1
+			background "menu_button_selection_bar"
+			type 1
+			textfont 3
+			textalign 6
+			textalignx -60
+			textscale 0.375
+			text "@PLATFORM_BACK_CAPS"
+			action
+			{
+				play "mouse_click";
+				close self;
+			}
+			onFocus { play "mouse_over"; setItemColor self backcolor 0 0 0 1; }
+			leaveFocus { setItemColor self backcolor 0 0 0 0; }
+		}
+	}
+}
